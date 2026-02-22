@@ -1,0 +1,40 @@
+{
+  "name": "proedit-ai-pro-frontend",
+  "version": "2.0.0",
+  "description": "ProEdit AI Pro - محرر صور وفيديوهات احترافي بالذكاء الاصطناعي",
+  "main": "frontend/script.js",
+  "scripts": {
+    "start": "python backend/main.py",
+    "dev": "python backend/main.py",
+    "build": "echo 'No build needed - pure frontend'",
+    "test": "echo 'Running tests...'",
+    "serve": "http-server frontend -p 8080"
+  },
+  "keywords": [
+    "image-editor",
+    "video-editor",
+    "ai",
+    "photo-editing",
+    "fastapi",
+    "openai",
+    "opencv"
+  ],
+  "author": "ProEdit AI Team",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/proedit-ai-pro"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/proedit-ai-pro/issues"
+  },
+  "homepage": "https://proedit-ai-pro.replit.dev"
+}

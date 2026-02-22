@@ -1,0 +1,33 @@
+{
+  "name": "ProEdit AI Pro",
+  "description": "محرر صور وفيديوهات احترافي بالذكاء الاصطناعي",
+  "repository": "https://github.com/yourusername/proedit-ai-pro",
+  "keywords": [
+    "image-editor",
+    "video-editor",
+    "ai",
+    "python",
+    "fastapi"
+  ],
+  "env": {
+    "PYTHON_RUNTIME": {
+      "description": "Python runtime version",
+      "value": "python-3.11"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/python"
+    }
+  ],
+  "scripts": {
+    "postdeploy": "python backend/main.py"
+  },
+  "success_url": "/frontend/",
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "free"
+    }
+  }
+}

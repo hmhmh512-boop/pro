@@ -1,0 +1,60 @@
+{
+  "name": "ProEdit AI",
+  "description": "محرر الصور والفيديوهات الاحترافي بالذكاء الاصطناعي المحلي",
+  "version": "1.0.0",
+  "author": "GitHub Copilot",
+  "license": "MIT",
+  "keywords": [
+    "image-editor",
+    "video-editor",
+    "ai",
+    "artificial-intelligence",
+    "photo-enhancement",
+    "local-processing",
+    "opencv",
+    "fastapi"
+  ],
+  "frontend": {
+    "type": "HTML/CSS/JavaScript",
+    "features": [
+      "Drag and drop file upload",
+      "Real-time preview",
+      "Progress tracking",
+      "RTL Support (Arabic)",
+      "Responsive design"
+    ]
+  },
+  "backend": {
+    "type": "Python FastAPI",
+    "port": 8000,
+    "features": [
+      "Image processing",
+      "Video processing",
+      "Local AI models",
+      "Async processing",
+      "CORS enabled"
+    ]
+  },
+  "tools": {
+    "image_enhancement": [
+      "super_resolution",
+      "denoise",
+      "enhance"
+    ],
+    "background": [
+      "remove_background",
+      "background_replace",
+      "object_removal"
+    ],
+    "color": [
+      "color_correction",
+      "auto_enhance",
+      "style_transfer"
+    ],
+    "video": [
+      "upscale_video",
+      "stabilize_video",
+      "interpolate_frames"
+    ]
+  }
+}

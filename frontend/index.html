@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#667eea">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="ProEdit AI">
+    <title>ProEdit AI Pro - محرر احترافي</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text x='50' y='50' font-size='80' text-anchor='middle' dominant-baseline='central'>🎬</text></svg>">
+    <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 180 180'><rect fill='%23667eea' width='180' height='180' rx='40'/><text x='90' y='90' font-size='100' fill='white' text-anchor='middle' dominant-baseline='central'>🎬</text></svg>">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">
+                <h1>🎨 ProEdit AI</h1>
+                <p>محرر صور وفيديوهات احترافي بالذكاء الاصطناعي</p>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Upload Section -->
+            <section class="upload-section">
+                <div class="upload-box" id="uploadBox">
+                    <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                    </svg>
+                    <h3>اسحب الصورة أو الفيديو هنا</h3>
+                    <p>أو اضغط لاختيار ملف</p>
+                    <input type="file" id="fileInput" accept="image/*,video/*" hidden>
+                </div>
+            </section>
+
+            <!-- Preview and Tools -->
+            <div class="editor-container">
+                <!-- Preview Section -->
+                <section class="preview-section">
+                    <div class="preview-box" id="previewBox">
+                        <p class="placeholder-text">معاينة هنا</p>
+                    </div>
+                    <div class="file-info" id="fileInfo" style="display: none;">
+                        <span id="fileName"></span>
+                        <span id="fileSize"></span>
+                    </div>
+                </section>
+
+                <!-- Tools Section -->
+                <aside class="tools-panel">
+                    <h2>أدوات التعديل (35+ أداة)</h2>
+                    
+                    <div class="tools-group">
+                        <h3>تحسين الجودة</h3>
+                        <button class="tool-btn" data-tool="super-resolution">
+                            📈 رفع الجودة
+                        </button>
+                        <button class="tool-btn" data-tool="denoise">
+                            🔊 إزالة التشويش
+                        </button>
+                        <button class="tool-btn" data-tool="enhance">
+                            ✨ تحسين الصورة
+                        </button>
+                        <button class="tool-btn" data-tool="sharpen">
+                            🔍 شحذ وتحديد
+                        </button>
+                        <button class="tool-btn" data-tool="edge-enhance">
+                            ⚡ تعزيز الحواف
+                        </button>
+                    </div>
+
+                    <div class="tools-group">
+                        <h3>التحكم في الألوان</h3>
+                        <button class="tool-btn" data-tool="brightness">
+                            ☀️ التحكم بالسطوع
+                        </button>
+                        <button class="tool-btn" data-tool="contrast">
+                            ◐ تعزيز التباين
+                        </button>
+                        <button class="tool-btn" data-tool="saturation">
+                            🌈 زيادة التشبع
+                        </button>
+                        <button class="tool-btn" data-tool="hdr">
+                            📸 تأثير HDR
+                        </button>
+                    </div>
+
+                    <div class="tools-group">
+                        <h3>التأثيرات اللونية</h3>
+                        <button class="tool-btn" data-tool="sepia">
+                            🟤 تأثير سيبيا
+                        </button>
+                        <button class="tool-btn" data-tool="cool">
+                            ❄️ تأثير بارد
+                        </button>
+                        <button class="tool-btn" data-tool="warm">
+                            🔥 تأثير دافئ
+                        </button>
+                        <button class="tool-btn" data-tool="aqua">
+                            💧 تأثير مائي
+                        </button>
+                        <button class="tool-btn" data-tool="invert">
+                            🔄 عكس الألوان
+                        </button>
+                    </div>
+
+                    <div class="tools-group">
+                        <h3>التأثيرات الفنية</h3>
+                        <button class="tool-btn" data-tool="cartoon">
+                            🎞️ تأثير كارتون
+                        </button>
+                        <button class="tool-btn" data-tool="vintage">
+                            📷 تأثير عتيق
+                        </button>
+                        <button class="tool-btn" data-tool="black-white">
+                            🖤 أبيض وأسود
+                        </button>
+                        <button class="tool-btn" data-tool="pencil">
+                            ✏️ رسم بالقلم
+                        </button>
+                        <button class="tool-btn" data-tool="posterize">
+                            🎨 تأثير بوستر
+                        </button>
+                    </div>
+
+                    <div class="tools-group">
+                        <h3>التأثيرات المتقدمة</h3>
+                        <button class="tool-btn" data-tool="blur">
+                            🌫️ طمس احترافي
+                        </button>
+                        <button class="tool-btn" data-tool="motion-blur">
+                            ⚡ طمس الحركة
+                        </button>
+                        <button class="tool-btn" data-tool="neon">
+                            💡 توهج نيون
+                        </button>
+                        <button class="tool-btn" data-tool="mirror">
+                            🪞 تأثير المرآة
+                        </button>
+                    </div>
+
+                    <div class="tools-group">
+                        <h3>التعديل الأساسي</h3>
+                        <button class="tool-btn" data-tool="rotate">
+                            🔄 تدوير 90°
+                        </button>
+                        <button class="tool-btn" data-tool="flip">
+                            ↔️ قلب أفقي
+                        </button>
+                        <button class="tool-btn" data-tool="compress">
+                            📦 ضغط ذكي
+                        </button>
+                    </div>
+
+                    <div class="tools-group">
+                        <h3>الخيارات</h3>
+                        <button class="tool-btn secondary" id="resetBtn">
+                            🔄 إعادة تعيين
+                        </button>
+                        <button class="tool-btn secondary" id="downloadBtn">
+                            ⬇️ تحميل النتيجة
+                        </button>
+                    </div>
+                </aside>
+            </div>
+
+            <!-- Processing Status -->
+            <div class="processing-status" id="processingStatus" style="display: none;">
+                <div class="spinner"></div>
+                <p id="statusMessage">جاري المعالجة...</p>
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© 2026 ProEdit AI - محرر احترافي للصور والفيديوهات</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
